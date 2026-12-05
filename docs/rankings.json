@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 09:20 UTC",
+ "updated": "2026-12-05 00:17 UTC",
  "season": 2026,
  "week": 14,
  "scoring": "PPR",
@@ -408,21 +408,6 @@
    "pos_rank": 11
   },
   {
-   "name": "Justin Jefferson",
-   "pos": "WR",
-   "team": "MIN",
-   "opp": "NE",
-   "home": false,
-   "proj": 15.9,
-   "floor": 6.0,
-   "ceiling": 22.2,
-   "last3": 15.2,
-   "implied": 22.8,
-   "injury": null,
-   "rank": 24,
-   "pos_rank": 4
-  },
-  {
    "name": "Ja'Marr Chase",
    "pos": "WR",
    "team": "CIN",
@@ -434,8 +419,8 @@
    "last3": 14.9,
    "implied": 23.5,
    "injury": null,
-   "rank": 25,
-   "pos_rank": 5
+   "rank": 24,
+   "pos_rank": 4
   },
   {
    "name": "Bucky Irving",
@@ -449,7 +434,7 @@
    "last3": 25.7,
    "implied": 21.0,
    "injury": null,
-   "rank": 26,
+   "rank": 25,
    "pos_rank": 10
   },
   {
@@ -464,8 +449,23 @@
    "last3": 15.0,
    "implied": 22.0,
    "injury": null,
-   "rank": 27,
+   "rank": 26,
    "pos_rank": 12
+  },
+  {
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "home": false,
+   "proj": 15.6,
+   "floor": 6.0,
+   "ceiling": 22.1,
+   "last3": 15.2,
+   "implied": 22.2,
+   "injury": null,
+   "rank": 27,
+   "pos_rank": 5
   },
   {
    "name": "Nico Collins",
@@ -543,21 +543,6 @@
    "pos_rank": 15
   },
   {
-   "name": "Kirk Cousins",
-   "pos": "QB",
-   "team": "MIN",
-   "opp": "NE",
-   "home": false,
-   "proj": 14.9,
-   "floor": 7.4,
-   "ceiling": 22.8,
-   "last3": 10.7,
-   "implied": 22.8,
-   "injury": null,
-   "rank": 33,
-   "pos_rank": 16
-  },
-  {
    "name": "Joe Milton III",
    "pos": "QB",
    "team": "PHI",
@@ -569,8 +554,8 @@
    "last3": 16.7,
    "implied": 23.0,
    "injury": null,
-   "rank": 34,
-   "pos_rank": 17
+   "rank": 33,
+   "pos_rank": 16
   },
   {
    "name": "Chase Brown",
@@ -584,7 +569,7 @@
    "last3": 13.6,
    "implied": 23.5,
    "injury": null,
-   "rank": 35,
+   "rank": 34,
    "pos_rank": 12
   },
   {
@@ -599,7 +584,7 @@
    "last3": 8.7,
    "implied": 34.0,
    "injury": null,
-   "rank": 36,
+   "rank": 35,
    "pos_rank": 1
   },
   {
@@ -614,8 +599,8 @@
    "last3": 16.3,
    "implied": 22.8,
    "injury": null,
-   "rank": 37,
-   "pos_rank": 18
+   "rank": 36,
+   "pos_rank": 17
   },
   {
    "name": "Justin Herbert",
@@ -628,6 +613,21 @@
    "ceiling": 22.6,
    "last3": 16.4,
    "implied": 19.8,
+   "injury": null,
+   "rank": 37,
+   "pos_rank": 18
+  },
+  {
+   "name": "Kirk Cousins",
+   "pos": "QB",
+   "team": "MIN",
+   "opp": "NE",
+   "home": false,
+   "proj": 14.6,
+   "floor": 6.9,
+   "ceiling": 22.8,
+   "last3": 10.7,
+   "implied": 22.2,
    "injury": null,
    "rank": 38,
    "pos_rank": 19
@@ -1077,7 +1077,7 @@
    "floor": 5.1,
    "ceiling": 22.4,
    "last3": 14.6,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 68,
    "pos_rank": 27
@@ -1377,7 +1377,7 @@
    "floor": 5.7,
    "ceiling": 18.7,
    "last3": 19.4,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 88,
    "pos_rank": 26
@@ -1488,6 +1488,21 @@
    "pos_rank": 29
   },
   {
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "team": "MIN",
+   "opp": "NE",
+   "home": false,
+   "proj": 10.4,
+   "floor": 2.0,
+   "ceiling": 17.3,
+   "last3": 1.6,
+   "implied": 22.2,
+   "injury": null,
+   "rank": 96,
+   "pos_rank": 34
+  },
+  {
    "name": "Harold Fannin Jr.",
    "pos": "TE",
    "team": "CLE",
@@ -1499,23 +1514,8 @@
    "last3": 13.1,
    "implied": 21.0,
    "injury": null,
-   "rank": 96,
-   "pos_rank": 6
-  },
-  {
-   "name": "Carson Wentz",
-   "pos": "QB",
-   "team": "MIN",
-   "opp": "NE",
-   "home": false,
-   "proj": 10.4,
-   "floor": 2.0,
-   "ceiling": 17.2,
-   "last3": 1.6,
-   "implied": 22.8,
-   "injury": null,
    "rank": 97,
-   "pos_rank": 34
+   "pos_rank": 6
   },
   {
    "name": "Jakobi Meyers",
@@ -1692,25 +1692,10 @@
    "floor": 2.1,
    "ceiling": 18.1,
    "last3": 7.6,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 109,
    "pos_rank": 35
-  },
-  {
-   "name": "T.J. Hockenson",
-   "pos": "TE",
-   "team": "MIN",
-   "opp": "NE",
-   "home": false,
-   "proj": 9.9,
-   "floor": 3.4,
-   "ceiling": 15.5,
-   "last3": 12.4,
-   "implied": 22.8,
-   "injury": null,
-   "rank": 110,
-   "pos_rank": 7
   },
   {
    "name": "Makai Lemon",
@@ -1724,7 +1709,7 @@
    "last3": 9.8,
    "implied": 23.0,
    "injury": null,
-   "rank": 111,
+   "rank": 110,
    "pos_rank": 36
   },
   {
@@ -1739,7 +1724,7 @@
    "last3": 8.5,
    "implied": 14.5,
    "injury": null,
-   "rank": 112,
+   "rank": 111,
    "pos_rank": 36
   },
   {
@@ -1754,8 +1739,23 @@
    "last3": 13.5,
    "implied": 22.0,
    "injury": null,
-   "rank": 113,
+   "rank": 112,
    "pos_rank": 37
+  },
+  {
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "team": "MIN",
+   "opp": "NE",
+   "home": false,
+   "proj": 9.8,
+   "floor": 3.4,
+   "ceiling": 15.3,
+   "last3": 12.4,
+   "implied": 22.2,
+   "injury": null,
+   "rank": 113,
+   "pos_rank": 7
   },
   {
    "name": "Anthony Richardson",
@@ -1797,7 +1797,7 @@
    "floor": 4.0,
    "ceiling": 15.6,
    "last3": 6.1,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 116,
    "pos_rank": 39
@@ -1812,7 +1812,7 @@
    "floor": 2.5,
    "ceiling": 15.4,
    "last3": 12.6,
-   "implied": 22.8,
+   "implied": 22.2,
    "injury": null,
    "rank": 117,
    "pos_rank": 34
@@ -1947,7 +1947,7 @@
    "floor": 2.8,
    "ceiling": 15.5,
    "last3": 11.5,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 126,
    "pos_rank": 43
@@ -2139,10 +2139,10 @@
    "opp": "NE",
    "home": false,
    "proj": 8.5,
-   "floor": 1.9,
+   "floor": 1.8,
    "ceiling": 15.5,
    "last3": 8.0,
-   "implied": 22.8,
+   "implied": 22.2,
    "injury": null,
    "rank": 139,
    "pos_rank": 38
@@ -2307,7 +2307,7 @@
    "floor": 1.8,
    "ceiling": 14.1,
    "last3": 6.9,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 150,
    "pos_rank": 51
@@ -2403,21 +2403,6 @@
    "pos_rank": 56
   },
   {
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "team": "NE",
-   "opp": "MIN",
-   "home": true,
-   "proj": 7.6,
-   "floor": 2.5,
-   "ceiling": 13.3,
-   "last3": 6.5,
-   "implied": 16.8,
-   "injury": null,
-   "rank": 157,
-   "pos_rank": 19
-  },
-  {
    "name": "Chris Rodriguez Jr.",
    "pos": "RB",
    "team": "JAX",
@@ -2429,8 +2414,23 @@
    "last3": 9.1,
    "implied": 24.8,
    "injury": null,
-   "rank": 158,
+   "rank": 157,
    "pos_rank": 44
+  },
+  {
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "team": "NE",
+   "opp": "MIN",
+   "home": true,
+   "proj": 7.6,
+   "floor": 2.5,
+   "ceiling": 13.2,
+   "last3": 6.5,
+   "implied": 16.2,
+   "injury": null,
+   "rank": 158,
+   "pos_rank": 19
   },
   {
    "name": "Ted Hurst III",
@@ -2830,9 +2830,9 @@
    "home": true,
    "proj": 6.6,
    "floor": 1.3,
-   "ceiling": 11.8,
+   "ceiling": 11.7,
    "last3": 6.6,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 185,
    "pos_rank": 28
@@ -3192,7 +3192,7 @@
    "floor": 0.5,
    "ceiling": 11.0,
    "last3": 7.5,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 209,
    "pos_rank": 80
@@ -3233,11 +3233,11 @@
    "team": "MIN",
    "opp": "NE",
    "home": false,
-   "proj": 5.5,
+   "proj": 5.4,
    "floor": 0.4,
    "ceiling": 12.0,
    "last3": 5.9,
-   "implied": 22.8,
+   "implied": 22.2,
    "injury": null,
    "rank": 212,
    "pos_rank": 83
@@ -3582,7 +3582,7 @@
    "floor": 0.7,
    "ceiling": 9.9,
    "last3": 5.6,
-   "implied": 22.8,
+   "implied": 22.2,
    "injury": null,
    "rank": 235,
    "pos_rank": 40
@@ -3657,7 +3657,7 @@
    "floor": 0.4,
    "ceiling": 10.7,
    "last3": 5.6,
-   "implied": 16.8,
+   "implied": 16.2,
    "injury": null,
    "rank": 240,
    "pos_rank": 61
@@ -3702,7 +3702,7 @@
    "floor": 0.1,
    "ceiling": 9.4,
    "last3": 8.9,
-   "implied": 22.8,
+   "implied": 22.2,
    "injury": null,
    "rank": 243,
    "pos_rank": 98
@@ -3865,9 +3865,9 @@
    "home": false,
    "proj": 4.3,
    "floor": 0.1,
-   "ceiling": 9.2,
+   "ceiling": 9.0,
    "last3": 3.4,
-   "implied": 22.8,
+   "implied": 22.2,
    "injury": null,
    "rank": 254,
    "pos_rank": 103
