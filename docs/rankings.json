@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 08:42 UTC",
+ "updated": "2026-12-12 08:58 UTC",
  "season": 2026,
  "week": 15,
  "scoring": "PPR",
@@ -128,11 +128,11 @@
    "team": "BUF",
    "opp": "CHI",
    "home": true,
-   "proj": 19.7,
+   "proj": 19.9,
    "floor": 8.3,
-   "ceiling": 27.4,
+   "ceiling": 27.5,
    "last3": 17.0,
-   "implied": 26.5,
+   "implied": 27.0,
    "injury": null,
    "rank": 5,
    "pos_rank": 3
@@ -143,11 +143,11 @@
    "team": "BUF",
    "opp": "CHI",
    "home": true,
-   "proj": 18.9,
-   "floor": 8.6,
-   "ceiling": 25.0,
+   "proj": 19.3,
+   "floor": 9.3,
+   "ceiling": 25.7,
    "last3": 12.5,
-   "implied": 26.5,
+   "implied": 27.0,
    "injury": null,
    "rank": 6,
    "pos_rank": 3
@@ -198,6 +198,21 @@
    "pos_rank": 4
   },
   {
+   "name": "Caleb Williams",
+   "pos": "QB",
+   "team": "CHI",
+   "opp": "BUF",
+   "home": false,
+   "proj": 17.6,
+   "floor": 9.7,
+   "ceiling": 25.4,
+   "last3": 20.3,
+   "implied": 25.5,
+   "injury": null,
+   "rank": 10,
+   "pos_rank": 5
+  },
+  {
    "name": "Jordan Love",
    "pos": "QB",
    "team": "GB",
@@ -209,8 +224,8 @@
    "last3": 14.4,
    "implied": 28.5,
    "injury": null,
-   "rank": 10,
-   "pos_rank": 5
+   "rank": 11,
+   "pos_rank": 6
   },
   {
    "name": "Patrick Mahomes",
@@ -224,8 +239,8 @@
    "last3": 15.1,
    "implied": 25.0,
    "injury": null,
-   "rank": 11,
-   "pos_rank": 6
+   "rank": 12,
+   "pos_rank": 7
   },
   {
    "name": "Bijan Robinson",
@@ -239,23 +254,8 @@
    "last3": 19.7,
    "implied": 18.5,
    "injury": null,
-   "rank": 12,
-   "pos_rank": 5
-  },
-  {
-   "name": "Caleb Williams",
-   "pos": "QB",
-   "team": "CHI",
-   "opp": "BUF",
-   "home": false,
-   "proj": 17.5,
-   "floor": 9.7,
-   "ceiling": 25.4,
-   "last3": 20.3,
-   "implied": 25.0,
-   "injury": null,
    "rank": 13,
-   "pos_rank": 7
+   "pos_rank": 5
   },
   {
    "name": "Cam Ward",
@@ -918,6 +918,21 @@
    "pos_rank": 22
   },
   {
+   "name": "Rome Odunze",
+   "pos": "WR",
+   "team": "CHI",
+   "opp": "BUF",
+   "home": false,
+   "proj": 13.7,
+   "floor": 4.4,
+   "ceiling": 21.7,
+   "last3": 21.7,
+   "implied": 25.5,
+   "injury": null,
+   "rank": 58,
+   "pos_rank": 18
+  },
+  {
    "name": "Ashton Jeanty",
    "pos": "RB",
    "team": "LV",
@@ -929,23 +944,8 @@
    "last3": 17.4,
    "implied": 19.5,
    "injury": null,
-   "rank": 58,
-   "pos_rank": 17
-  },
-  {
-   "name": "Rome Odunze",
-   "pos": "WR",
-   "team": "CHI",
-   "opp": "BUF",
-   "home": false,
-   "proj": 13.6,
-   "floor": 4.4,
-   "ceiling": 21.7,
-   "last3": 21.7,
-   "implied": 25.0,
-   "injury": null,
    "rank": 59,
-   "pos_rank": 18
+   "pos_rank": 17
   },
   {
    "name": "Mike Evans",
@@ -1128,6 +1128,21 @@
    "pos_rank": 23
   },
   {
+   "name": "D'Andre Swift",
+   "pos": "RB",
+   "team": "CHI",
+   "opp": "BUF",
+   "home": false,
+   "proj": 13.0,
+   "floor": 6.2,
+   "ceiling": 19.4,
+   "last3": 14.9,
+   "implied": 25.5,
+   "injury": null,
+   "rank": 72,
+   "pos_rank": 21
+  },
+  {
    "name": "Stefon Diggs",
    "pos": "WR",
    "team": "WAS",
@@ -1139,7 +1154,7 @@
    "last3": 9.4,
    "implied": 24.0,
    "injury": null,
-   "rank": 72,
+   "rank": 73,
    "pos_rank": 24
   },
   {
@@ -1153,21 +1168,6 @@
    "ceiling": 20.5,
    "last3": 15.9,
    "implied": 19.0,
-   "injury": null,
-   "rank": 73,
-   "pos_rank": 21
-  },
-  {
-   "name": "D'Andre Swift",
-   "pos": "RB",
-   "team": "CHI",
-   "opp": "BUF",
-   "home": false,
-   "proj": 12.6,
-   "floor": 6.2,
-   "ceiling": 19.2,
-   "last3": 14.9,
-   "implied": 25.0,
    "injury": null,
    "rank": 74,
    "pos_rank": 22
@@ -1375,9 +1375,9 @@
    "home": true,
    "proj": 11.5,
    "floor": 3.7,
-   "ceiling": 18.6,
+   "ceiling": 18.8,
    "last3": 13.9,
-   "implied": 26.5,
+   "implied": 27.0,
    "injury": null,
    "rank": 88,
    "pos_rank": 28
@@ -1420,9 +1420,9 @@
    "home": true,
    "proj": 11.4,
    "floor": 3.8,
-   "ceiling": 19.1,
+   "ceiling": 19.2,
    "last3": 11.4,
-   "implied": 26.5,
+   "implied": 27.0,
    "injury": null,
    "rank": 91,
    "pos_rank": 30
@@ -1518,6 +1518,21 @@
    "pos_rank": 32
   },
   {
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "team": "CHI",
+   "opp": "BUF",
+   "home": false,
+   "proj": 11.1,
+   "floor": 3.6,
+   "ceiling": 16.3,
+   "last3": 6.9,
+   "implied": 25.5,
+   "injury": null,
+   "rank": 98,
+   "pos_rank": 5
+  },
+  {
    "name": "Aaron Jones",
    "pos": "RB",
    "team": "MIN",
@@ -1529,7 +1544,7 @@
    "last3": 13.5,
    "implied": 24.0,
    "injury": null,
-   "rank": 98,
+   "rank": 99,
    "pos_rank": 33
   },
   {
@@ -1544,7 +1559,7 @@
    "last3": 15.6,
    "implied": 16.5,
    "injury": null,
-   "rank": 99,
+   "rank": 100,
    "pos_rank": 32
   },
   {
@@ -1559,23 +1574,8 @@
    "last3": 11.7,
    "implied": 18.8,
    "injury": null,
-   "rank": 100,
-   "pos_rank": 34
-  },
-  {
-   "name": "Colston Loveland",
-   "pos": "TE",
-   "team": "CHI",
-   "opp": "BUF",
-   "home": false,
-   "proj": 11.0,
-   "floor": 3.6,
-   "ceiling": 16.3,
-   "last3": 6.9,
-   "implied": 25.0,
-   "injury": null,
    "rank": 101,
-   "pos_rank": 5
+   "pos_rank": 34
   },
   {
    "name": "Luther Burden III",
@@ -1587,7 +1587,7 @@
    "floor": 3.2,
    "ceiling": 18.2,
    "last3": 6.4,
-   "implied": 25.0,
+   "implied": 25.5,
    "injury": null,
    "rank": 102,
    "pos_rank": 31
@@ -1728,6 +1728,21 @@
    "pos_rank": 35
   },
   {
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "team": "BUF",
+   "opp": "CHI",
+   "home": true,
+   "proj": 10.3,
+   "floor": 3.5,
+   "ceiling": 16.7,
+   "last3": 8.4,
+   "implied": 27.0,
+   "injury": null,
+   "rank": 112,
+   "pos_rank": 7
+  },
+  {
    "name": "Jaylen Waddle",
    "pos": "WR",
    "team": "DEN",
@@ -1739,7 +1754,7 @@
    "last3": 10.0,
    "implied": 24.0,
    "injury": null,
-   "rank": 112,
+   "rank": 113,
    "pos_rank": 36
   },
   {
@@ -1754,7 +1769,7 @@
    "last3": 13.0,
    "implied": 23.5,
    "injury": null,
-   "rank": 113,
+   "rank": 114,
    "pos_rank": 37
   },
   {
@@ -1769,7 +1784,7 @@
    "last3": 12.7,
    "implied": 16.5,
    "injury": null,
-   "rank": 114,
+   "rank": 115,
    "pos_rank": 36
   },
   {
@@ -1784,8 +1799,8 @@
    "last3": 3.3,
    "implied": 28.5,
    "injury": null,
-   "rank": 115,
-   "pos_rank": 7
+   "rank": 116,
+   "pos_rank": 8
   },
   {
    "name": "Antonio Williams",
@@ -1799,7 +1814,7 @@
    "last3": 13.5,
    "implied": 24.0,
    "injury": null,
-   "rank": 116,
+   "rank": 117,
    "pos_rank": 38
   },
   {
@@ -1814,23 +1829,8 @@
    "last3": 9.8,
    "implied": 24.2,
    "injury": null,
-   "rank": 117,
-   "pos_rank": 39
-  },
-  {
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "team": "BUF",
-   "opp": "CHI",
-   "home": true,
-   "proj": 10.1,
-   "floor": 3.4,
-   "ceiling": 16.5,
-   "last3": 8.4,
-   "implied": 26.5,
-   "injury": null,
    "rank": 118,
-   "pos_rank": 8
+   "pos_rank": 39
   },
   {
    "name": "Keenan Allen",
@@ -2028,6 +2028,21 @@
    "pos_rank": 39
   },
   {
+   "name": "Kyle Monangai",
+   "pos": "RB",
+   "team": "CHI",
+   "opp": "BUF",
+   "home": false,
+   "proj": 9.2,
+   "floor": 3.0,
+   "ceiling": 17.1,
+   "last3": 8.5,
+   "implied": 25.5,
+   "injury": null,
+   "rank": 132,
+   "pos_rank": 39
+  },
+  {
    "name": "Tank Dell",
    "pos": "WR",
    "team": "HOU",
@@ -2039,7 +2054,7 @@
    "last3": 7.5,
    "implied": 23.0,
    "injury": null,
-   "rank": 132,
+   "rank": 133,
    "pos_rank": 44
   },
   {
@@ -2054,8 +2069,8 @@
    "last3": 8.1,
    "implied": 23.0,
    "injury": null,
-   "rank": 133,
-   "pos_rank": 39
+   "rank": 134,
+   "pos_rank": 40
   },
   {
    "name": "Cade Otton",
@@ -2069,23 +2084,8 @@
    "last3": 7.5,
    "implied": 24.2,
    "injury": null,
-   "rank": 134,
-   "pos_rank": 12
-  },
-  {
-   "name": "Kyle Monangai",
-   "pos": "RB",
-   "team": "CHI",
-   "opp": "BUF",
-   "home": false,
-   "proj": 9.2,
-   "floor": 3.0,
-   "ceiling": 17.0,
-   "last3": 8.5,
-   "implied": 25.0,
-   "injury": null,
    "rank": 135,
-   "pos_rank": 40
+   "pos_rank": 12
   },
   {
    "name": "T.J. Hockenson",
@@ -2890,9 +2890,9 @@
    "home": false,
    "proj": 6.7,
    "floor": 1.2,
-   "ceiling": 12.1,
+   "ceiling": 12.2,
    "last3": 3.4,
-   "implied": 25.0,
+   "implied": 25.5,
    "injury": null,
    "rank": 189,
    "pos_rank": 72
@@ -3207,7 +3207,7 @@
    "floor": 1.0,
    "ceiling": 10.0,
    "last3": 6.2,
-   "implied": 26.5,
+   "implied": 27.0,
    "injury": null,
    "rank": 210,
    "pos_rank": 55
@@ -3498,6 +3498,21 @@
    "pos_rank": 63
   },
   {
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "team": "BUF",
+   "opp": "CHI",
+   "home": true,
+   "proj": 5.2,
+   "floor": 1.0,
+   "ceiling": 10.0,
+   "last3": 2.7,
+   "implied": 27.0,
+   "injury": null,
+   "rank": 230,
+   "pos_rank": 35
+  },
+  {
    "name": "Noah Fant",
    "pos": "TE",
    "team": "NO",
@@ -3509,8 +3524,8 @@
    "last3": 5.6,
    "implied": 18.2,
    "injury": null,
-   "rank": 230,
-   "pos_rank": 35
+   "rank": 231,
+   "pos_rank": 36
   },
   {
    "name": "Darnell Washington",
@@ -3523,21 +3538,6 @@
    "ceiling": 10.3,
    "last3": 4.4,
    "implied": 21.5,
-   "injury": null,
-   "rank": 231,
-   "pos_rank": 36
-  },
-  {
-   "name": "Dawson Knox",
-   "pos": "TE",
-   "team": "BUF",
-   "opp": "CHI",
-   "home": true,
-   "proj": 5.1,
-   "floor": 1.0,
-   "ceiling": 9.9,
-   "last3": 2.7,
-   "implied": 26.5,
    "injury": null,
    "rank": 232,
    "pos_rank": 37
@@ -3648,6 +3648,21 @@
    "pos_rank": 92
   },
   {
+   "name": "Salvon Ahmed",
+   "pos": "RB",
+   "team": "CHI",
+   "opp": "BUF",
+   "home": false,
+   "proj": 4.9,
+   "floor": 0.5,
+   "ceiling": 9.8,
+   "last3": 4.8,
+   "implied": 25.5,
+   "injury": null,
+   "rank": 240,
+   "pos_rank": 65
+  },
+  {
    "name": "Zavion Thomas",
    "pos": "WR",
    "team": "CHI",
@@ -3655,27 +3670,12 @@
    "home": false,
    "proj": 4.9,
    "floor": 0.1,
-   "ceiling": 9.2,
+   "ceiling": 9.3,
    "last3": 7.5,
-   "implied": 25.0,
-   "injury": null,
-   "rank": 240,
-   "pos_rank": 93
-  },
-  {
-   "name": "Salvon Ahmed",
-   "pos": "RB",
-   "team": "CHI",
-   "opp": "BUF",
-   "home": false,
-   "proj": 4.8,
-   "floor": 0.5,
-   "ceiling": 9.8,
-   "last3": 4.8,
-   "implied": 25.0,
+   "implied": 25.5,
    "injury": null,
    "rank": 241,
-   "pos_rank": 65
+   "pos_rank": 93
   },
   {
    "name": "Theo Johnson",
@@ -4302,7 +4302,7 @@
    "floor": 0.1,
    "ceiling": 7.8,
    "last3": 3.7,
-   "implied": 25.0,
+   "implied": 25.5,
    "injury": null,
    "rank": 283,
    "pos_rank": 51
@@ -4343,11 +4343,11 @@
    "team": "CHI",
    "opp": "BUF",
    "home": false,
-   "proj": 3.5,
+   "proj": 3.6,
    "floor": -0.0,
-   "ceiling": 6.8,
+   "ceiling": 6.9,
    "last3": 1.3,
-   "implied": 25.0,
+   "implied": 25.5,
    "injury": null,
    "rank": 286,
    "pos_rank": 74
